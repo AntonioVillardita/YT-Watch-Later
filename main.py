@@ -169,7 +169,7 @@ def add_video(entries, videos, videos_container):
         'title': entries['title'].get(),
         'channel': entries['channel'].get(),
         'duration': entries['duration'].get(),
-        'thumbnail_url': entries['thumbnail'].get(),
+        'thumbnail_url': entries['thumbnail_url'].get(),
         'video_url': entries['video_url'].get()
     }
     

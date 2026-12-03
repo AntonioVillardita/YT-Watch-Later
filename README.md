@@ -16,6 +16,7 @@ Preso dall'euforia di godermi ciò che non ho mai avuto fino a quel momento, ho 
 Quì nasce un nuovo problema, che nonostante abbia provato a contrastare non bastava, ed è quì che nasce l'idea per una nuova possibile soluzione.  
 Crearlo da 0 con Python, l'unico linguaggio che conoscevo meglio, con la sua moderna interfaccia grafica "CustomTkinter".  
 Questa è la versione non web in Python (CTK) del "Guarda Più Tardi" di Youtube.
+Quasi interamente fatto con IA, ma sempre con la mia supervisione al codice.
 
 ## Funzionamento/Esempio di Utilizzo
 
@@ -25,7 +26,6 @@ ed inserendo l'URL del video nell'apposita barra, si otterranno i principali dat
 L'immagine di anteprima è cliccabile per andare direttamente al video nel Browser; con i comandi per modificare i dati già inseriti, eliminare un video inserito, modificare i dati prima dell'inserimento, creare, rinominare o eliminare una cartella/playlist.  
 La Home rimarrà sempre vuota, perciò serve creare la prima cartella/playlist come destinazione per il primo video, comodo per dividere tutti i video inseriti per categoria.  
 Ho ottimizzato le performance implementando un sistema di Caching che ottimizza la quantità e la velocità per le richieste API delle thumbnails ed il peso dei widget durante la visualizzazione, tale da permettere anche di mostrare centinaia di video contemporaneamente nella stessa playlist.  
-Quasi interamente fatto con IA, ma sempre con la mia supervisione al codice.
 
 ## Installazione
 

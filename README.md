@@ -15,7 +15,7 @@ Usando spesso youtube, da ragazzino ho scoperto la sezione "Guarda Più Tardi". 
 Preso dall'euforia di godermi ciò che non ho mai avuto fino a quel momento, ho cominciato a salvarne un po' troppi, fino ad arrivare ai 5.000 cioè il limite che ti consente la piattaforma.  
 Quì nasce un nuovo problema, che nonostante abbia provato a contrastare non bastava, ed è quì che nasce l'idea per una nuova possibile soluzione.  
 Crearlo da 0 con Python, l'unico linguaggio che conoscevo meglio, con la sua moderna interfaccia grafica "CustomTkinter".  
-Questa è la versione non web in Python (CTK) del "Guarda Più Tardi" di Youtube.
+Questa è la versione non web in Python (CTK) del "Guarda Più Tardi" di Youtube.  
 Quasi interamente fatto con IA, ma sempre con la mia supervisione al codice.
 
 ## Funzionamento/Esempio di Utilizzo
